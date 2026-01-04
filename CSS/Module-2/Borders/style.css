@@ -1,0 +1,27 @@
+h3{
+    color: aquamarine;
+    background-color: rgb(106, 39, 198);
+    text-align: center;
+}
+div{
+    /* margin: 10px; */
+    background-color: rgb(39, 198, 193);
+    border: 3px solid ;
+    border-radius: 15px;
+    padding: 3px;
+    /* margin: 10px 5px;  TB RL */
+     /* margin: 10px 5px 15px;    T RL B  */
+     margin: 10px 5px 15px 10px; /*  T R B L */
+}
+.highlight{
+    color: chocolate;
+}
+input[type="text"]{
+    background-color: aquamarine;
+    color:gray;
+    padding: 5px;
+    border: 2px solid rgb(26, 7, 7);
+}
+input[type="placeholder"]{
+    color:gray;
+}

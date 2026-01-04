@@ -1,0 +1,15 @@
+*{
+    font-family: sans-serif;
+}
+h3{
+    background-color: #6199d8;
+    text-align: center;
+    width: 20%;
+}
+.lorem, .box{
+    color: #1e0e9bb1;
+}
+.block{
+     background-color: #5bd5c5;
+     width: 70%;
+}

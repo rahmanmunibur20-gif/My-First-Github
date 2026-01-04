@@ -1,0 +1,24 @@
+body{
+    background-color: #dde0e2;
+}
+h3{
+    text-align: center;
+    background-color: aquamarine;
+}
+#lorem{
+    color: rgb(30, 175, 180);
+    font-size: large;
+}
+ul{
+    background-color: burlywood;
+    width: 40%;
+}
+.para{
+    color: rgb(20, 128, 81);
+    background-color: rgb(225, 154, 216);
+     /* font-size: 20px;
+     font-family: Arial; */
+      font-weight: bold;
+       line-height: 1.2;
+
+}
